@@ -34,6 +34,7 @@ public class TransactionAdapter extends RecyclerView.Adapter<TransactionAdapter.
         holder.description.setText(transaction.getDescription());
 
         if(transaction.isIncome()) {
+
             holder.amount.setText(String.format("+₹%.2f", transaction.getAmount()));
             holder.amount.setTextColor(holder.itemView.getContext().getColor(android.R.color.holo_green_dark));
         } else {
